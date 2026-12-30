@@ -1,0 +1,9 @@
+[project]
+name = "demo-7-no-workflows"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = ["flask>=2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
